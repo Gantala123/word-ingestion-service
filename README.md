@@ -30,7 +30,7 @@ This application consists of three main components:
 docker-compose up -d
 ```
 
-5. Access the application(UI) at http://localhost
+5. Access the application(UI) at http://localhost:3000
 
 ## API Endpoints
 
