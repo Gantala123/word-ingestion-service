@@ -1,0 +1,4 @@
+com\radware\wordingestion\service\TextProcessingService.class
+com\radware\wordingestion\controller\TextController.class
+com\radware\wordingestion\WordIngestionServiceApplication.class
+com\radware\wordingestion\config\RabbitMQConfig.class
